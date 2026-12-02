@@ -1,7 +1,7 @@
 {
   "name": "Sinus QTc — Calculadora de intervalo QT corregido",
   "short_name": "Sinus QTc",
-  "description": "Calculadora de QT corregido con Bazett, Fridericia, Framingham y Hodges.",
+  "description": "Calculadora de intervalo QT corregido mediante la fórmula de Bazett.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
