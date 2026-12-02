@@ -1,0 +1,16 @@
+{
+  "name": "Sinus QTc — Calculadora de intervalo QT corregido",
+  "short_name": "Sinus QTc",
+  "description": "Calculadora de QT corregido con Bazett, Fridericia, Framingham y Hodges.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5fbff",
+  "theme_color": "#073b70",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
