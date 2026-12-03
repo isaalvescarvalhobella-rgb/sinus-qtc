@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Sinus QTc</title>
+  <desc id="desc">Ícone do aplicativo com coração e nome Sinus QTc centralizados.</desc>
+  <rect width="512" height="512" rx="108" fill="#ffffff"/>
+  <g transform="translate(32 6) scale(.64)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#073b70" stroke-width="18" d="M350 500C275 449 190 376 175 277C164 205 199 151 258 146C305 142 337 170 350 203C363 170 395 142 442 146C501 151 536 205 525 277C510 376 425 449 350 500Z"/>
+    <path stroke="#073b70" stroke-width="18" d="M276 148C263 110 271 79 302 54M302 151C303 107 320 69 348 40M399 151C399 107 419 75 447 55"/>
+    <path stroke="#f25a00" stroke-width="12" d="M298 166C334 119 389 98 453 116"/>
+    <path stroke="#073b70" stroke-width="18" d="M211 302H254C266 302 270 281 283 281S300 302 313 302H327L340 222L356 344L371 302H392C410 302 419 267 442 267S474 302 493 302"/>
+    <path stroke="#f25a00" stroke-width="12" d="M339 370V399M339 385H470M470 370V399M350 376L339 385L350 394M459 376L470 385L459 394"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" letter-spacing="-2">
+    <text x="250" y="414" text-anchor="end" fill="#073b70">Sinus</text>
+    <text x="262" y="414" text-anchor="start" fill="#f25a00">QTc</text>
+  </g>
+</svg>
